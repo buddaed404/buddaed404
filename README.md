@@ -2,7 +2,7 @@
 
 **Embedded Software Developer at Ford Motor Company** | Bare-Metal Firmware & RTOS | Automotive, Optical Networking & Mobile
 
-Embedded Software Engineer with experience developing bare-metal firmware and RTOS-based systems across optical networking, automotive, and mobile platforms. Focused on performance optimization, hardware bring-up, low-level debugging, and embedded C/C++ development.
+Embedded Software Engineer with experience developing bare-metal firmware and RTOS-based systems across optical networking, automotive, and mobile platforms. Focused on performance optimization, hardware bring-up, low-level debugging, and C/C++ development.
 
 <div align="center">
 
@@ -17,7 +17,7 @@ Embedded Software Engineer with experience developing bare-metal firmware and RT
   <br>
 
 - **Embedded Software Developer** — **Ford Motor Company** *(Sep 2026 – Present · Ottawa, ON)*
-  - Android UserHAL development in C++
+  - Android HAL development in C++
 - **Embedded Software Developer** — **Ciena** *(Jan 2025 – Sep 2026 · Ottawa, ON)*
 - **Display Firmware Developer** — **Qualcomm** *(May 2024 – Dec 2024 · Markham, ON)*
   - Zephyr RTOS on RISC-V, Linux user/kernel-mode display drivers, Snapdragon SoC Device Tree, and Intel FPGA emulation validation
