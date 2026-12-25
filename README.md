@@ -2,7 +2,7 @@
 
 **Embedded Software Developer at Ford Motor Company** | Bare-Metal Firmware & RTOS | Automotive, Optical Networking & Mobile
 
-Embedded Software Engineer with experience developing bare-metal firmware and RTOS-based systems across optical networking, automotive, and mobile platforms. Focused on performance optimization, hardware bring-up, low-level debugging, and C/C++ development.
+Embedded Software Engineer with experience developing bare-metal firmware and RTOS-based systems across optical networking, automotive, and mobile platforms. Focused on performance optimization, hardware bring-up, low-level debugging, and embedded C/C++ development.
 
 <div align="center">
 
